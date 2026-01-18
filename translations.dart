@@ -1,0 +1,51 @@
+import 'package:get/get.dart';
+
+class AppTranslations extends Translations {
+  @override
+  Map<String, Map<String, String>> get keys => {
+    'ar': {
+      'app_title': 'مدونة الحسابات',
+      'login': 'تسجيل الدخول',
+      'username': 'اسم المستخدم',
+      'password': 'كلمة المرور',
+      'enter': 'دخول',
+      'accounts': 'الحسابات',
+      'no_accounts': 'لا توجد حسابات',
+      'add_account': 'إضافة حساب جديد',
+      'account_name': 'اسم الحساب',
+      'amount': 'المبلغ',
+      'details': 'التفاصيل',
+      'credit': 'له',
+      'debit': 'عليه',
+      'balance': 'الرصيد',
+      'add_operation': 'إضافة عملية',
+      'add_image': 'إضافة صورة',
+      'save': 'حفظ',
+      'save_new': 'حفظ وإضافة جديدة',
+      'logout': 'تسجيل الخروج',
+      'about': 'حول التطبيق',
+    },
+    'en': {
+      'app_title': 'Accounts Book',
+      'login': 'Login',
+      'username': 'Username',
+      'password': 'Password',
+      'enter': 'Enter',
+      'accounts': 'Accounts',
+      'no_accounts': 'No accounts',
+      'add_account': 'Add Account',
+      'account_name': 'Account Name',
+      'amount': 'Amount',
+      'details': 'Details',
+      'credit': 'Credit',
+      'debit': 'Debit',
+      'balance': 'Balance',
+      'add_operation': 'Add Operation',
+      'add_image': 'Add Image',
+      'save': 'Save',
+      'save_new': 'Save & New',
+      'logout': 'Logout',
+      'about': 'About',
+    },
+  };
+}
